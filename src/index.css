@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-night-950 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .container-app {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-glow-500 px-5 py-2.5 text-sm font-semibold text-white shadow-glow transition hover:bg-glow-600 hover:shadow-lg active:scale-95 disabled:opacity-60 disabled:shadow-none;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-night-200 bg-white px-5 py-2.5 text-sm font-semibold text-night-800 transition hover:border-glow-400 hover:text-glow-600 active:scale-95;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium text-white/80 transition hover:bg-white/10 hover:text-white;
+  }
+  .card {
+    @apply rounded-2xl border border-night-100 bg-white shadow-card transition duration-300;
+  }
+  .section-label {
+    @apply text-xs font-bold uppercase tracking-[0.2em] text-glow-500;
+  }
+  .badge-demo {
+    @apply inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-amber-800;
+  }
+  .badge-coming {
+    @apply inline-flex items-center gap-1 rounded-full bg-night-100 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-night-600;
+  }
+}
